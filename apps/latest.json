@@ -1,9 +1,9 @@
 {
-  "versionCode": 71,
+  "versionCode": 72,
   "versionName": "0.0.1",
   "apkUrl": "https://raw.githubusercontent.com/thangdang7798/ex2-mochi-car/main/apps/geely-ex2.apk",
-  "sha256": "549e33c08b6a1bdc0b367bec5574fa96d3bb0565f3da5d9f39945919279f04f9",
-  "sizeBytes": 1835290,
-  "changelog": "Sửa bản đồ Hành trình đứng mãi ở “Đang tải bản đồ…” khi dùng mạng Viettel; bản đồ tự tải lại khi có mạng trở lại.",
+  "sha256": "f73ff1b0f90326926cbcbaa85252b5705fe18cf35610764b7284f7a45a8700bd",
+  "sizeBytes": 1853766,
+  "changelog": "Thêm tính năng gửi ảnh, GIF và video làm hình nền động lên màn hình xe (bản Pro); hỗ trợ tắt nhanh chế độ Nghỉ ngơi / Cắm trại.",
   "mandatory": false
 }
