@@ -1,9 +1,9 @@
 {
-  "versionCode": 72,
+  "versionCode": 73,
   "versionName": "0.0.1",
   "apkUrl": "https://raw.githubusercontent.com/thangdang7798/ex2-mochi-car/main/apps/geely-ex2.apk",
-  "sha256": "f73ff1b0f90326926cbcbaa85252b5705fe18cf35610764b7284f7a45a8700bd",
-  "sizeBytes": 1853766,
-  "changelog": "Thêm tính năng gửi ảnh, GIF và video làm hình nền động lên màn hình xe (bản Pro); hỗ trợ tắt nhanh chế độ Nghỉ ngơi / Cắm trại.",
+  "sha256": "b6b208b704fac593fdfb236d1c0a3bc23233f54fed6b0be59d76425c6e09ed9e",
+  "sizeBytes": 1870726,
+  "changelog": "Thêm mục Tải tệp lên xe ngay trên Tổng quan (thay nhiệt độ ngoài trời), gom gọn Cài APK, Hình nền động, Âm khoá xe và Âm thanh AVAS vào màn hình riêng.",
   "mandatory": false
 }
