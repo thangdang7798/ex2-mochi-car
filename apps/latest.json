@@ -1,9 +1,9 @@
 {
-  "versionCode": 74,
+  "versionCode": 75,
   "versionName": "0.0.1",
   "apkUrl": "https://raw.githubusercontent.com/thangdang7798/ex2-mochi-car/main/apps/geely-ex2.apk",
-  "sha256": "36df724f6fecd60d1842777aeb32654886dfae9808ef6846a7c49be87500f25c",
-  "sizeBytes": 1887342,
-  "changelog": "Thêm Đề nổ từ xa: trượt để đề nổ ở Trang chủ (gọi ngầm vào SIM bộ đề nổ trên xe), chỉ hiện khi đã điền số điện thoại trong Cài đặt",
+  "sha256": "b5189f1928bee86957de1b0274f8c9effe4f7dbab4307005ae2f66f58b45ed2c",
+  "sizeBytes": 1903726,
+  "changelog": "Theo dõi sạc từ xa: thẻ Đang sạc ở Trang chủ báo còn bao nhiêu phút sạc xong, điện áp, dòng điện, công suất; chạm vào xem biểu đồ điện áp, dòng điện và 7 lần sạc gần nhất (cần Mochi Car bản mới, xe bản Pro)",
   "mandatory": false
 }
