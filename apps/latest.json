@@ -1,9 +1,9 @@
 {
-  "versionCode": 73,
+  "versionCode": 74,
   "versionName": "0.0.1",
   "apkUrl": "https://raw.githubusercontent.com/thangdang7798/ex2-mochi-car/main/apps/geely-ex2.apk",
-  "sha256": "b6b208b704fac593fdfb236d1c0a3bc23233f54fed6b0be59d76425c6e09ed9e",
-  "sizeBytes": 1870726,
-  "changelog": "Thêm mục Tải tệp lên xe ngay trên Tổng quan (thay nhiệt độ ngoài trời), gom gọn Cài APK, Hình nền động, Âm khoá xe và Âm thanh AVAS vào màn hình riêng.",
+  "sha256": "36df724f6fecd60d1842777aeb32654886dfae9808ef6846a7c49be87500f25c",
+  "sizeBytes": 1887342,
+  "changelog": "Thêm Đề nổ từ xa: trượt để đề nổ ở Trang chủ (gọi ngầm vào SIM bộ đề nổ trên xe), chỉ hiện khi đã điền số điện thoại trong Cài đặt",
   "mandatory": false
 }
