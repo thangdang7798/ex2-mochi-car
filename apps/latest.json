@@ -1,9 +1,9 @@
 {
-  "versionCode": 75,
+  "versionCode": 76,
   "versionName": "0.0.1",
   "apkUrl": "https://raw.githubusercontent.com/thangdang7798/ex2-mochi-car/main/apps/geely-ex2.apk",
-  "sha256": "b5189f1928bee86957de1b0274f8c9effe4f7dbab4307005ae2f66f58b45ed2c",
-  "sizeBytes": 1903726,
-  "changelog": "Theo dõi sạc từ xa: thẻ Đang sạc ở Trang chủ báo còn bao nhiêu phút sạc xong, điện áp, dòng điện, công suất; chạm vào xem biểu đồ điện áp, dòng điện và 7 lần sạc gần nhất (cần Mochi Car bản mới, xe bản Pro)",
+  "sha256": "d553fcb04d4fa37036060835e928e8ed18e6c9382355db24ccef49c821a4d382",
+  "sizeBytes": 1936758,
+  "changelog": "Điều hoà: giảm quạt gió về 0 để tắt gió. Thêm Thông báo lên xe: tin nhắn Zalo, Messenger, SMS… hiện thành popup trên màn hình xe (đang thử nghiệm trên một số xe)",
   "mandatory": false
 }
