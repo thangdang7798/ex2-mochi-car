@@ -1,9 +1,9 @@
 {
-  "versionCode": 76,
+  "versionCode": 77,
   "versionName": "0.0.1",
   "apkUrl": "https://raw.githubusercontent.com/thangdang7798/ex2-mochi-car/main/apps/geely-ex2.apk",
-  "sha256": "d553fcb04d4fa37036060835e928e8ed18e6c9382355db24ccef49c821a4d382",
-  "sizeBytes": 1936758,
-  "changelog": "Điều hoà: giảm quạt gió về 0 để tắt gió",
+  "sha256": "a4f1e04fa5e628dd15efa82fc8d6f43f1be19728a5d2f674eadabf137588ebb1",
+  "sizeBytes": 1936798,
+  "changelog": "Đề nổ từ xa: che hẳn màn hình cuộc gọi khi gọi ngầm (bật “Hiển thị trên ứng dụng khác” ở Cài đặt › Đề nổ từ xa)",
   "mandatory": false
 }
