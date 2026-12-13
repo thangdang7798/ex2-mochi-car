@@ -4,6 +4,6 @@
   "apkUrl": "https://raw.githubusercontent.com/thangdang7798/ex2-mochi-car/main/apps/geely-ex2.apk",
   "sha256": "d553fcb04d4fa37036060835e928e8ed18e6c9382355db24ccef49c821a4d382",
   "sizeBytes": 1936758,
-  "changelog": "Điều hoà: giảm quạt gió về 0 để tắt gió. Thêm Thông báo lên xe: tin nhắn Zalo, Messenger, SMS… hiện thành popup trên màn hình xe (đang thử nghiệm trên một số xe)",
+  "changelog": "Điều hoà: giảm quạt gió về 0 để tắt gió",
   "mandatory": false
 }
