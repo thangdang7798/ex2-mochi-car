@@ -1,9 +1,9 @@
 {
-  "versionCode": 78,
+  "versionCode": 79,
   "versionName": "0.0.1",
   "apkUrl": "https://raw.githubusercontent.com/thangdang7798/ex2-mochi-car/main/apps/geely-ex2.apk",
-  "sha256": "1d3e9b700c9622df72f4c1218aac03fce252ee7463f160e89a647b6bb6703830",
-  "sizeBytes": 1936798,
-  "changelog": "Đề nổ từ xa: gọi ngầm không còn màn hình chờ — vẫn dùng ứng dụng bình thường trong lúc gửi lệnh",
+  "sha256": "ed86020baafa4522df7360cdeaf86542820ed6608d444c16e553353047466e37",
+  "sizeBytes": 1953770,
+  "changelog": "WiFi: tự kết nối lại xe khi bạn bật điểm phát sóng, kể cả sau khi khởi động lại điện thoại; giao diện Cài đặt gọn hơn",
   "mandatory": false
 }
