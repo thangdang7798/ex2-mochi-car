@@ -1,9 +1,9 @@
 {
-  "versionCode": 79,
+  "versionCode": 80,
   "versionName": "0.0.1",
   "apkUrl": "https://raw.githubusercontent.com/thangdang7798/ex2-mochi-car/main/apps/geely-ex2.apk",
-  "sha256": "ed86020baafa4522df7360cdeaf86542820ed6608d444c16e553353047466e37",
-  "sizeBytes": 1953770,
-  "changelog": "WiFi: tự kết nối lại xe khi bạn bật điểm phát sóng, kể cả sau khi khởi động lại điện thoại; giao diện Cài đặt gọn hơn",
+  "sha256": "00e95b4c9f8a27ea5091778ef3b1b11c16f2c19d00b003e356e526d7fc62c0fd",
+  "sizeBytes": 1953802,
+  "changelog": "Sửa lỗi và tối ưu hệ thống",
   "mandatory": false
 }
