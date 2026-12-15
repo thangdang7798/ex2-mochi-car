@@ -1,9 +1,9 @@
 {
-  "versionCode": 80,
+  "versionCode": 81,
   "versionName": "0.0.1",
   "apkUrl": "https://raw.githubusercontent.com/thangdang7798/ex2-mochi-car/main/apps/geely-ex2.apk",
-  "sha256": "00e95b4c9f8a27ea5091778ef3b1b11c16f2c19d00b003e356e526d7fc62c0fd",
-  "sizeBytes": 1953802,
-  "changelog": "Sửa lỗi và tối ưu hệ thống",
+  "sha256": "aafebb5aacbc1c973ca43e9dd693ac03eaaecdf1579dac56a2fec23961d4e971",
+  "sizeBytes": 1986634,
+  "changelog": "Thêm tính năng Điều khiển xe từ xa khi khác mạng Wi-Fi (bản Pro), cải thiện kết nối và sửa lỗi",
   "mandatory": false
 }
