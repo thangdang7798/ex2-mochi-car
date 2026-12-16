@@ -1,9 +1,9 @@
 {
-  "versionCode": 84,
+  "versionCode": 85,
   "versionName": "0.0.1",
   "apkUrl": "https://raw.githubusercontent.com/thangdang7798/ex2-mochi-car/main/apps/geely-ex2.apk",
-  "sha256": "d897961c0ddd4623ba74552d1b0ac7b0a9af23e318d267a7d4d0265043497382",
-  "sizeBytes": 1986946,
-  "changelog": "Thêm giao diện tối dịu mắt vào buổi tối (Cài đặt → Giao diện → Chế độ sáng / tối)",
+  "sha256": "d52816715b50e35768448cf2b5db6f5ddcbdfd3b4b460ef73393701455cb1a2f",
+  "sizeBytes": 2007870,
+  "changelog": "Kết nối xe mượt hơn: không nhảy qua lại WiFi/Từ xa khi bật tắt máy, vào Từ xa nhanh hơn khi xa xe. Đề nổ từ xa: tự kết nối và báo \"Xe đã nổ máy\" trên điện thoại",
   "mandatory": false
 }
