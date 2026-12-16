@@ -1,9 +1,9 @@
 {
-  "versionCode": 82,
+  "versionCode": 83,
   "versionName": "0.0.1",
   "apkUrl": "https://raw.githubusercontent.com/thangdang7798/ex2-mochi-car/main/apps/geely-ex2.apk",
-  "sha256": "0c330de114dfa4a78c8a7c7393bd0914e9fc81f799b0434e41de5b1906694086",
-  "sizeBytes": 1970250,
-  "changelog": "Tối ưu hiệu năng và độ ổn định tính năng Điều khiển xe từ xa",
+  "sha256": "6eb5e1a17685aaff94a41f2d4b66a51cf27a7c8d4236312a49cae097818cc372",
+  "sizeBytes": 1986946,
+  "changelog": "Thêm giao diện tối dịu mắt vào buổi tối (Cài đặt → Giao diện → Chế độ sáng / tối)",
   "mandatory": false
 }
