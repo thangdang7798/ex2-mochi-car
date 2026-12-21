@@ -1,9 +1,9 @@
 {
-  "versionCode": 86,
+  "versionCode": 87,
   "versionName": "0.0.1",
   "apkUrl": "https://raw.githubusercontent.com/thangdang7798/ex2-mochi-car/main/apps/geely-ex2.apk",
-  "sha256": "9ade2ca07dbac2e8bed56cf5c841c4ec01f80aafb4905aa7dcdb71051130fa96",
+  "sha256": "3c3cf01acc56cc8319d6c0ced5be778ee004bd406507347fa328d108db14fdf9",
   "sizeBytes": 2007870,
-  "changelog": "Sửa lỗi sau Đề nổ từ xa (chế độ Bluetooth): ứng dụng không còn chạy nền tìm xe mãi khi xe không ở gần",
+  "changelog": "Sửa lỗi sau Đề nổ từ xa: xe và điện thoại cùng bắt một WiFi không còn bị ngắt kết nối liên tục",
   "mandatory": false
 }
