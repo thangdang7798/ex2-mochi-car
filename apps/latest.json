@@ -1,9 +1,9 @@
 {
-  "versionCode": 88,
+  "versionCode": 89,
   "versionName": "0.0.1",
   "apkUrl": "https://raw.githubusercontent.com/thangdang7798/ex2-mochi-car/main/apps/geely-ex2.apk",
-  "sha256": "703d42a2d8e8ac4e8d4d7009e0b3fdd912d461bc653eb6bcda74776fd4672f2d",
+  "sha256": "c14353da0b00e527addb9b28e2b6d56516ada2d3323ac3d42dc7f5ff5b365c11",
   "sizeBytes": 2025758,
-  "changelog": "Thêm Nhắn tin tới xe ở Tổng quan: gõ tin trên điện thoại, hiện ngay trên màn hình xe (cần cập nhật Mochi Car bản mới nhất)",
+  "changelog": "Chuyển Nhắn tin tới xe từ Tổng quan vào mục Thông báo lên xe trong Cài đặt cho gọn",
   "mandatory": false
 }
