@@ -1,9 +1,9 @@
 {
-  "versionCode": 87,
+  "versionCode": 88,
   "versionName": "0.0.1",
   "apkUrl": "https://raw.githubusercontent.com/thangdang7798/ex2-mochi-car/main/apps/geely-ex2.apk",
-  "sha256": "3c3cf01acc56cc8319d6c0ced5be778ee004bd406507347fa328d108db14fdf9",
-  "sizeBytes": 2007870,
-  "changelog": "Sửa lỗi sau Đề nổ từ xa: xe và điện thoại cùng bắt một WiFi không còn bị ngắt kết nối liên tục",
+  "sha256": "703d42a2d8e8ac4e8d4d7009e0b3fdd912d461bc653eb6bcda74776fd4672f2d",
+  "sizeBytes": 2025758,
+  "changelog": "Thêm Nhắn tin tới xe ở Tổng quan: gõ tin trên điện thoại, hiện ngay trên màn hình xe (cần cập nhật Mochi Car bản mới nhất)",
   "mandatory": false
 }
