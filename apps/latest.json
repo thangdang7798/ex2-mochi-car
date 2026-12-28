@@ -1,9 +1,9 @@
 {
-  "versionCode": 89,
+  "versionCode": 90,
   "versionName": "0.0.1",
   "apkUrl": "https://raw.githubusercontent.com/thangdang7798/ex2-mochi-car/main/apps/geely-ex2.apk",
-  "sha256": "c14353da0b00e527addb9b28e2b6d56516ada2d3323ac3d42dc7f5ff5b365c11",
-  "sizeBytes": 2025758,
-  "changelog": "Chuyển Nhắn tin tới xe từ Tổng quan vào mục Thông báo lên xe trong Cài đặt cho gọn",
+  "sha256": "1560e75caacc163c614a28b0f753ccbf420ceb80e7516ed193a3d3317730c466",
+  "sizeBytes": 2026262,
+  "changelog": "Điều khiển nhanh có thêm 6 nút: Đỗ xe tạm, Cắm trại, Hướng gió, Dọn dẹp, Về Home và Tắt nguồn xe (có hỏi xác nhận). Nút nào còn mờ thì cần cập nhật Mochi Car trên xe lên bản mới",
   "mandatory": false
 }
