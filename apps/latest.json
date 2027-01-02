@@ -1,9 +1,9 @@
 {
-  "versionCode": 92,
+  "versionCode": 93,
   "versionName": "0.0.1",
   "apkUrl": "https://raw.githubusercontent.com/thangdang7798/ex2-mochi-car/main/apps/geely-ex2.apk",
-  "sha256": "4b9cb1ace2f2273f75b13069a13d63ed9e23a33009b0b1819bfe4c54bad59d9c",
-  "sizeBytes": 2026302,
-  "changelog": "Sửa lỗi mất kết nối khi điện thoại và xe cùng dùng WiFi từ cục phát WiFi: nếu bị ngắt, ứng dụng tự kết nối lại, không cần mở app. Vẫn kết nối được với xe khi cục phát WiFi hết dữ liệu. Sau khi cập nhật, hãy mở app và kết nối với xe một lần",
+  "sha256": "72c2539b185b58086605e0a6db1c08733916a4e8db2d275f637794b24a4fb25a",
+  "sizeBytes": 2044514,
+  "changelog": "Mới: gửi địa điểm lên xe. Trong Google Maps bấm Chia sẻ rồi chọn \"Gửi địa điểm lên xe\", hoặc vào Hành trình để dán link, gõ địa chỉ. Màn hình xe hiện nút Dẫn đường. Xe cần Mochi Car bản 380 trở lên. Gọn hơn: dùng WiFi không còn phải chọn Bluetooth của xe, ứng dụng tự kết nối khi lên xe",
   "mandatory": false
 }
