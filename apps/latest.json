@@ -1,9 +1,9 @@
 {
-  "versionCode": 93,
+  "versionCode": 94,
   "versionName": "0.0.1",
   "apkUrl": "https://raw.githubusercontent.com/thangdang7798/ex2-mochi-car/main/apps/geely-ex2.apk",
-  "sha256": "72c2539b185b58086605e0a6db1c08733916a4e8db2d275f637794b24a4fb25a",
+  "sha256": "8a5e2810f083e0f2ca4fdd4d87ace581167ff438a684dc0c5c941491efcc5107",
   "sizeBytes": 2044514,
-  "changelog": "Mới: gửi địa điểm lên xe. Trong Google Maps bấm Chia sẻ rồi chọn \"Gửi địa điểm lên xe\", hoặc vào Hành trình để dán link, gõ địa chỉ. Màn hình xe hiện nút Dẫn đường. Xe cần Mochi Car bản 380 trở lên. Gọn hơn: dùng WiFi không còn phải chọn Bluetooth của xe, ứng dụng tự kết nối khi lên xe",
+  "changelog": "Gọn hơn: trong Hành trình, phần gửi địa điểm lên xe thu thành một nút ở góc trên, bấm vào mới mở. Chia sẻ từ Google Maps sẽ tự mở bảng gửi. Còn địa điểm chưa gửi được thì nút có chấm cam nhắc",
   "mandatory": false
 }
